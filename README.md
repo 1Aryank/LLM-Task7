@@ -1,4 +1,17 @@
-# First-Order Logic Backward Chaining
+---
+
+# Task 8
+
+This project was extended using LangChain.
+
+The system retrieves relevant facts and rules from a knowledge base using BM25 retrieval and passes the query to the backward-chaining logical inference engine.
+
+Output includes:
+
+- Retrieved context
+- Logical query
+- TRUE/FALSE result
+- Inference trace# First-Order Logic Backward Chaining
 
 This repository contains a small backward-chaining inference engine written from scratch in Python. It works on a practical subset of first-order logic: **definite Horn clauses**.
 
